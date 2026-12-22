@@ -1,0 +1,11 @@
+---
+layout: all-rulings
+---
+
+{%- capture the_basics -%}{% include the-basics.md %}{%- endcapture -%}
+{{ the_basics | markdownify }}
+<h2 id="card-rulings">Card Rulings</h2>
+{%- assign sorted_rulings = site.rulings | sort_natural: "title" -%}
+{%- for ruling in sorted_rulings %}
+{{ ruling.content }}
+{%- endfor %}

@@ -1,0 +1,16 @@
+collections:
+  rulings:
+    output: true
+    permalink: /goat-indv-rulings/:name.html
+
+defaults:
+  - scope:
+      path: ""
+      type: "rulings"
+    values:
+      layout: "goat-indv-card"
+
+exclude:
+  - README.md
+  - LICENSE
+  - scripts/_filerename.txt
