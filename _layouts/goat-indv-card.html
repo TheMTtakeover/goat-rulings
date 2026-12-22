@@ -42,7 +42,14 @@
     <div class="container mx-auto max-width-1100">
      <a class="returntolist" href="../index.html"><span>&lt;&lt; Return to list</span></a> 
     
-    {{content}}
+    {{content}}{%- if page.mentioned_in and page.mentioned_in.size > 0 %}
+    <details class="mentioned-in-rulings">
+      <summary>Mentioned In Other Rulings:</summary>
+      {%- for group in page.mentioned_in %}
+      <p class="mentioned-in-source"><a href="{{ group.filename }}">{{ group.title | escape }}</a></p>
+      {{ group.rulings_html }}
+      {%- endfor %}
+    </details>{%- endif %}
     
     </div>
   </body>
