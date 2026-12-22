@@ -142,3 +142,23 @@ nav a:hover {
   color: #B8556C;
   border-color: white;
 }
+
+/* Mentioned in other rulings section */
+.mentioned-in-rulings {
+  margin-top: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.mentioned-in-rulings > summary {
+  cursor: pointer;
+  margin-bottom: 1rem;
+}
+
+.mentioned-in-rulings > summary:hover {
+  color: #B8556C;
+}
+
+.mentioned-in-source {
+  margin-top: 1.25rem;
+  margin-bottom: 0.5rem;
+}
