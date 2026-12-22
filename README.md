@@ -26,5 +26,5 @@ Individual card files in `_rulings/` are the single source of truth. Both `index
 ## Environment
 - Ruby version 3.4.11
 - Jekyll version 4.4.1
-- Bootstrap version 5.3.8
+- Bootstrap version 5.3.9
 - Font Awesome version 6.7.2
